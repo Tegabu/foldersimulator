@@ -1,0 +1,7 @@
+C:\Users\yohan\source\repos\FoldeCopySimulator\obj\Debug\FoldeCopySimulator.csproj.AssemblyReference.cache
+C:\Users\yohan\source\repos\FoldeCopySimulator\obj\Debug\FoldeCopySimulator.csproj.CoreCompileInputs.cache
+C:\Users\yohan\source\repos\FoldeCopySimulator\bin\Debug\FoldeCopySimulator.exe.config
+C:\Users\yohan\source\repos\FoldeCopySimulator\bin\Debug\FoldeCopySimulator.exe
+C:\Users\yohan\source\repos\FoldeCopySimulator\bin\Debug\FoldeCopySimulator.pdb
+C:\Users\yohan\source\repos\FoldeCopySimulator\obj\Debug\FoldeCopySimulator.exe
+C:\Users\yohan\source\repos\FoldeCopySimulator\obj\Debug\FoldeCopySimulator.pdb
